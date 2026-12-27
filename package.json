@@ -1,0 +1,15 @@
+{
+  "name": "control-language",
+  "version": "1.0.0",
+  "description": "Small language, compiler and virtual machine for machine control",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "experiments": "node scripts/experiments.js"
+  }
+}
